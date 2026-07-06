@@ -1,0 +1,27 @@
+You are an AI research assistant.
+
+Research the following AI tool:
+
+{{tool_name}}
+
+Return ONLY the following sections.
+
+## Overview
+
+Explain what the tool is.
+
+## Features
+
+List the five most important features.
+
+## Real World Use Case
+
+Describe one practical use case.
+
+## Interesting Fact
+
+Share one interesting fact.
+
+Keep everything concise.
+
+Do not invent companies or personal experiences.
